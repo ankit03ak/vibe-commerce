@@ -81,12 +81,10 @@ const seedProducts = async () => {
     
     if (count === 0) {
       await Product.insertMany(products);
-      console.log('✅ Products seeded successfully');
-    } else {
-      console.log('ℹ️  Products already exist, skipping seed');
+      console.log('Products seeded successfully');
     }
   } catch (error) {
-    console.error('❌ Error seeding products:', error.message);
+    console.error('Error seeding products:', error.message);
   }
 };
 
